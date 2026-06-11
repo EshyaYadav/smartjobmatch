@@ -4,3 +4,4 @@ venv/
 __pycache__/ 
 frontend/node_modules/ 
 *.pyc
+.vercel
